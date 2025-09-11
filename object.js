@@ -7,9 +7,6 @@ const hena = {
     mothersname :  "chootmarani",
 }
 
-// console.log(hena.fullname)
-// console.log(hena.age) 
-// console.log(hena.friends)
-
+   
 const key = Object.keys(hena)
 console.log(key)
